@@ -1,0 +1,95 @@
+Third-party attributions for skills in this repository.
+
+Unisoul-authored text is licensed under CC-BY-4.0 (see LICENSE). The
+four SEO skills (hreflang-checker, internal-linker, competitor-watch,
+backlink-gap) declare no third-party sources in their files.
+
+The notes below cover skills that paraphrase or link to third-party
+works. Those skills are not verbatim copies of the upstream files.
+See the Sources section in a skill's SKILL.md, where present, for
+specific upstream paths.
+
+------------------------------------------------------------------------------
+video-vo-script
+
+This skill paraphrases methods from the following third-party works.
+
+1. HyperFrames story-design, story-spine, and script-format references
+   Repository: https://github.com/heygen-com/hyperframes
+   License: Apache License 2.0
+   Copyright: HeyGen and contributors, as stated in that repository.
+
+2. SuperCMO writing-video-scripts skill (timing budget, hook-first,
+   monologue-then-split)
+   Repository: https://github.com/SupercmoHQ/superCMO-skills
+   License: Apache License 2.0
+   Copyright (c) 2026 Kshitiz Kumar
+   See also NOTICE in that repository.
+
+3. marketingskills copywriting, AI-tells blacklist, and ad-creative
+   hook system
+   Repository: https://github.com/coreyhaines31/marketingskills
+   License: MIT License
+   Copyright (c) 2025 Corey Haines
+
+Apache-2.0 and MIT are permissive licences and are compatible with
+redistribution of this paraphrased skill under the repository CC-BY-4.0
+licence, provided these notices and the original licence terms are kept.
+
+The Apache License 2.0 is available at
+https://www.apache.org/licenses/LICENSE-2.0
+The MIT License text is included in the marketingskills repository.
+
+------------------------------------------------------------------------------
+explainer-music-prompts
+
+This skill is an original orchestrator. It does not vendor the
+music-composition library. It tells an Agent to read that library from
+its public repository or from a local checkout.
+
+Music Composition Agent Skill
+Repository: https://github.com/sjy051/music-composition
+Documentation and skill content: Creative Commons Attribution 4.0
+International (CC-BY-4.0)
+Code in scripts/: MIT License
+Copyright (c) 2026 SJY051 and contributors
+
+Recommended attribution (from that repository's LICENSE.md):
+
+    Based on “Music Composition Agent Skill”, licensed under CC BY 4.0.
+
+CC-BY-4.0 is compatible with this repository's CC-BY-4.0 licence. If
+you include or adapt files from the library itself, keep that project's
+attribution, licence notice, and indication of changes.
+
+------------------------------------------------------------------------------
+brand-kit-to-hyperframes
+
+This skill is an original orchestration pipeline. It links to
+third-party skills and docs and tells the Agent to load them; it does
+not vendor or fork those files.
+
+1. HyperFrames skills and guides (route, Figma import, creative QA,
+   faceless explainer)
+   Repository: https://github.com/heygen-com/hyperframes
+   License: Apache License 2.0
+   Copyright: HeyGen and contributors, as stated in that repository.
+
+2. Anthropic frontend-design skill (linked for anti-generic visual
+   critique)
+   Repository: https://github.com/anthropics/skills
+   License: The repository README states that many skills, including
+   the public Agent Skills collection, are open source under Apache 2.0.
+   This skill only links to frontend-design; it does not copy that file.
+
+3. Figma MCP server guide skills (figma-use, figma-generate-design)
+   Repository: https://github.com/figma/mcp-server-guide
+   License: No LICENSE file was present at the repository root when
+   checked on 2026-12-02. This skill only links to those documents; it
+   does not copy them. Do not vendor Figma skill text into this
+   repository until a licence that permits that redistribution is
+   confirmed.
+
+Apache-2.0 material that is only linked, not copied, does not need to
+be re-licensed here. The original orchestration text in SKILL.md is
+licensed under this repository's CC-BY-4.0 licence.
