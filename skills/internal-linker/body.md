@@ -1,6 +1,6 @@
 # Internal linker
 
-Find places where a contextual link would help a useful page, and propose a precise insertion. Do not spray links. Site-specific rules (crawl method, off-limits templates, branch and QA process, anchor style) come from the assistant's memory and project notes. Read those first; they override this skill.
+Find places where a contextual link would help a useful page, and propose a precise insertion. Do not spray links. Site-specific rules (crawl method, off-limits templates, branch and QA process, anchor style) come from the Agent's memory and project notes. Read those first; they override this skill.
 
 Related skills: `seo-content-refresh` (one change per page, change log, verdicts), `seo-article-writing`, `seo-site-audit`.
 

@@ -1,11 +1,11 @@
 # Backlink gap
 
-Find realistic link prospects from a competitor gap, unlinked mentions, and assets worth linking to. Stop at a shortlist and drafted pitches. Site-specific rules (competitor list, brand-name variants, tools and credit caps, outreach permissions, claims policy) come from the assistant's memory and project notes. Read those first; they override this skill.
+Find realistic link prospects from a competitor gap, unlinked mentions, and assets worth linking to. Stop at a shortlist and drafted pitches. Site-specific rules (competitor list, brand-name variants, tools and credit caps, outreach permissions, claims policy) come from the Agent's memory and project notes. Read those first; they override this skill.
 
 Related skills: `competitor-watch`, `ai-answer-visibility` (citation / listicle shortlists), `seo-article-writing`, `seo-content-refresh`.
 
 ## Hard limits
-- **Never send outreach.** Do not email, submit a form, post, comment, DM, or pitch anyone, and do not use a sequencer or MCP to send. Draft only, then hand the shortlist to the owner. An assistant's approval is not the owner's approval.
+- **Never send outreach.** Do not email, submit a form, post, comment, DM, or pitch anyone, and do not use a sequencer or MCP to send. Draft only, then hand the shortlist to the owner. An Agent's approval is not the owner's approval.
 - Never change robots, canonicals, noindex or redirects without the owner's explicit OK.
 - Stay inside any credit cap for paid SEO data tools; log what you could and could not pull.
 - Don't scrape or store a prospect's full article text. Keep URL, title, snippet, and why it matters.

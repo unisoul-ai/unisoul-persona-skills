@@ -1,6 +1,6 @@
 # Competitor watch
 
-A weekly, disk-backed snapshot of named competitors and the SERPs for a stable keyword set, then a short diff with recommended actions. Site-specific rules (competitor list, keyword set, storage path, tools and credit caps, claims policy) come from the assistant's memory and project notes. Read those first; they override this skill.
+A weekly, disk-backed snapshot of named competitors and the SERPs for a stable keyword set, then a short diff with recommended actions. Site-specific rules (competitor list, keyword set, storage path, tools and credit caps, claims policy) come from the Agent's memory and project notes. Read those first; they override this skill.
 
 Related skills: `seo-content-refresh` (what to change on the site), `seo-article-writing`, `ai-answer-visibility`, `backlink-gap`, `hreflang-checker`.
 

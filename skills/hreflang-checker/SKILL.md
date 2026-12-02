@@ -7,7 +7,7 @@ description: >-
 ---
 # Hreflang checker
 
-A read-only audit of language and region alternates so each locale URL points at a complete, reciprocal, indexable cluster. Site-specific rules (locale list, URL pattern, default locale, sitemap location, QA reviewer) come from the assistant's memory and project notes. Read those first; they override this skill.
+A read-only audit of language and region alternates so each locale URL points at a complete, reciprocal, indexable cluster. Site-specific rules (locale list, URL pattern, default locale, sitemap location, QA reviewer) come from the Agent's memory and project notes. Read those first; they override this skill.
 
 Related skills: `seo-site-audit` (broader technical health and deploy snapshots), `seo-content-refresh`, `seo-article-writing`.
 
