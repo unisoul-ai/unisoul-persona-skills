@@ -25,7 +25,8 @@ Skills that teach Agents to use Unisoul itself live in a separate repository, [u
 | [video-vo-script](skills/video-vo-script) | Write a punchy, timed voiceover script for a short product promo or explainer, as one continuous story. |
 | [explainer-music-prompts](skills/explainer-music-prompts) | Turn a video script and beat timings into text-to-music prompts and a cue sheet. |
 | [brand-kit-to-hyperframes](skills/brand-kit-to-hyperframes) | Turn a Figma brand kit into on-brand HyperFrames storyboard frames or a composition, without inventing brand tokens. |
+| [speaker-sandwich-compositing](skills/speaker-sandwich-compositing) | Turn a face-to-camera clip into a short where HyperFrames graphics sit behind, beside and in front of the speaker. |
 
 ## Licence
 
-Unisoul-authored content in this repository is licensed under [CC-BY-4.0](LICENSE). Third-party works that these skills paraphrase or link to keep their own licences; see [NOTICE](NOTICE).
+Unisoul-authored content in this repository is licensed under [CC-BY-4.0](LICENSE). The [speaker-sandwich-compositing](skills/speaker-sandwich-compositing) skill and its scripts are licensed under [MIT](skills/speaker-sandwich-compositing/LICENSE). Third-party works that these skills paraphrase or link to keep their own licences; see [NOTICE](NOTICE).
